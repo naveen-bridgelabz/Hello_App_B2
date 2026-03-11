@@ -15,3 +15,16 @@ class ArrayList{
 		
 	}
 }
+
+/*
+Git Branch cmd
+
+git branch <branch-name>		-->  create new branch
+git checkout <branch-name>		-->  switch to that branch
+
+[or]
+
+git checkout -b <branch-name>   -->  create and switch at same time
+
+
+*/
